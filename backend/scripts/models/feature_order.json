@@ -1,0 +1,18 @@
+[
+  "duration",
+  "protocol_type_tcp",
+  "protocol_type_udp",
+  "src_bytes",
+  "dst_bytes",
+  "total_bytes",
+  "packets_sent",
+  "packets_received",
+  "total_packets",
+  "bytes_per_packet",
+  "packets_per_second",
+  "dst_port",
+  "src_port",
+  "is_privileged_dst",
+  "is_privileged_src",
+  "is_common_service_port"
+]
